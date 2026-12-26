@@ -73,3 +73,7 @@ Next time `bl` in the CLI reboots straight into the bootloader, no button needed
 GPL-3.0, like Betaflight (see [LICENSE](LICENSE)). The prebuilt image is built from Betaflight 2026.12.2 plus the files
 in this repository. No BetaFPV firmware, bootloader or dump is included. The pinout and the bootloader protocol were
 worked out by reading the stock firmware and probing the board; the code here is written from scratch.
+
+---
+
+*In memory of the test drone, [lost in a field](docs/memorial.svg) after its flips and rolls.*

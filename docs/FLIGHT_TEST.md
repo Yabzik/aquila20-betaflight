@@ -17,7 +17,7 @@ Betaflight's default PIDs and filters.
 - A fresh LiHV pack was detected as 3S and the OSD said "LAND NOW" on the ground. Fixed with `force_battery_cell_count = 2`
   and `vbat_max_cell_voltage = 440` (see [LESSONS.md](LESSONS.md)).
 - After that the drone flew well outdoors, including aggressive flying, flips and rolls.
-- The drone was then lost in a field: the video dropped, it was disarmed without video and not found. The cause of the video loss is
+- The drone was then [lost in a field](memorial.svg): the video dropped, it was disarmed without video and not found. The cause of the video loss is
   not known and there is no log or DVR recording of that flight, so nothing can be said about the firmware's part in it, if any.
 
 ## Not tested
