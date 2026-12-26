@@ -1,0 +1,7 @@
+# SWD backups contain BetaFPV's bootloader and must not be published
+tools/swd_dumps/
+
+# local build output and logs
+*.bbl
+*.csv
+__pycache__/

@@ -1,0 +1,58 @@
+# Aquila20 settings used for the outdoor test flights.
+# Paste into the Betaflight CLI after `defaults` (the first flash needs `defaults` anyway).
+# Switch layout copies the stock firmware: AUX1 arm, AUX2 Angle/Horizon/Acro, AUX3 rate profile, AUX4 turtle.
+
+# --- motors ---
+# 8 % idle: at 6 % one motor (front right) ran unevenly
+set motor_idle = 800
+
+# --- battery: 2S LiHV ---
+# A fresh LiHV pack (8.7 V) was auto-detected as 3S and the OSD showed "LAND NOW".
+set force_battery_cell_count = 2
+set vbat_max_cell_voltage = 440
+# The board has no current sensor. Rough virtual meter, not calibrated against a real measurement.
+set current_meter = VIRTUAL
+set ibatv_scale = 220
+set ibatv_offset = 50
+
+# --- blackbox on the added W25Q128 (see docs/HARDWARE.md) ---
+set blackbox_device = SPIFLASH
+set blackbox_mode = NORMAL
+
+# --- switches ---
+aux 0 0 0 1700 2100 0 0
+aux 1 1 1 900 1300 0 0
+aux 2 2 1 1300 1700 0 0
+aux 3 35 3 1700 2100 0 0
+adjrange 0 0 2 900 2100 12 2 0 0
+rateprofile 0
+set rateprofile_name = SLOW
+set roll_srate = 40
+set pitch_srate = 40
+set yaw_srate = 40
+rateprofile 1
+set rateprofile_name = MID
+rateprofile 2
+set rateprofile_name = FAST
+set roll_srate = 90
+set pitch_srate = 90
+set yaw_srate = 90
+rateprofile 0
+
+# --- OSD (53x20 HD grid, kept above the goggles' own status bar) ---
+set osd_link_quality_pos = 2114
+set osd_rssi_dbm_pos = 2146
+set osd_link_tx_power_pos = 2178
+set osd_tim_2_pos = 3148
+set osd_vbat_pos = 482
+set osd_avg_cell_voltage_pos = 2562
+set osd_rate_profile_name_pos = 3532
+set osd_throttle_pos = 3564
+set osd_flymode_pos = 3596
+set osd_disarmed_pos = 2294
+set osd_ah_pos = 2233
+set osd_crosshairs_pos = 2360
+set osd_flip_arrow_pos = 2234
+set craft_name = AQUILA20
+
+save
